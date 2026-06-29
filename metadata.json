@@ -1,0 +1,8 @@
+{
+  "name": "HumanOS,",
+  "description": "An AI-powered operating system for managing last-minute crises, academic sprints, and project crunches. Features a proactive mission engine, predictive bottleneck analysis, and an interactive Digital Twin chatbot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
